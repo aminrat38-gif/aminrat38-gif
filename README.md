@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Amin 👋
 
-<!--
-**aminrat38-gif/aminrat38-gif** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Independent Developer interested in AI, Cloud Computing, and Open Source Software.
 
-Here are some ideas to get you started:
+## 🚀 Interests
+- Artificial Intelligence
+- Machine Learning
+- Cloud Infrastructure
+- Automation
+- Distributed Systems
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Technologies
+- Python
+- JavaScript
+- Linux
+- Docker
+- Git
+
+## 📚 Currently Learning
+- AMD ROCm
+- GPU Computing
+- AI Model Optimization
+- Cloud-Native Applications
+
+## 🌱 Open Source
+I enjoy exploring open-source technologies and building practical projects to learn new concepts.
+
+## 🎯 Goals
+Develop scalable applications and gain hands-on experience with accelerated computing platforms.
